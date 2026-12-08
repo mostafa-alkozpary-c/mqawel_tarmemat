@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemap.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://YOUR-DOMAIN.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:title>قص خرسانة ليزر في الكويت - تنفيذ احترافي بدون اهتزاز</video:title>
+      <video:description>شاهد أعمال قص الخرسانة بالليزر والمنشار الماسي وتخريم الخرسانة بالكور وترميم المباني في الكويت - للتواصل 55361270</video:description>
+      <video:content_loc>https://YOUR-DOMAIN.com/WhatsApp%20Video%202026-12-08%20at%2011.32.29%20PM.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

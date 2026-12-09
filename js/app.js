@@ -3,7 +3,7 @@
 
   const PHONE_INTERNATIONAL = "96555361270";
 
-  // All 19 workspace videos sorted with lightest clips first for fast page performance
+  // 8 lightweight workspace videos (including the 3 hero preview clips)
   const PROJECT_VIDEOS = [
     {
       file: "WhatsApp Video 2026-12-08 at 11.32.29 PM.mp4",
@@ -60,83 +60,6 @@
       categoryLabel: "قص جدران وأسقف",
       title: "مقاول قص خرسانة وتعديل فتحات",
       desc: "قص وتعديل واجهات وجدران خرسانية في المواقع السكنية."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.40.42 PM (3).mp4",
-      category: "restoration",
-      categoryLabel: "مقاول ترميم",
-      title: "ترميم وتأهيل مقاطع خرسانية",
-      desc: "تنفيذ أعمال مقاول ترميم ومعالجة العناصر الخرسانية بدقة."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.40.41 PM.mp4",
-      category: "laser",
-      categoryLabel: "قص خرسانة ليزر",
-      title: "تقطيع خرسانة ليزر للفتحات الكبيرة",
-      desc: "مراحل قص خرسانة مسلحة بسماكات عالية باستخدام منشار الجدار."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.40.42 PM.mp4",
-      category: "concrete",
-      categoryLabel: "قص جدران وأسقف",
-      title: "قص بلاطات خرسانية وفتحات درج",
-      desc: "قص السقف الخرساني لعمل مناور المصاعد والدرج الداخلي."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.29 PM.mp4",
-      category: "core",
-      categoryLabel: "تخريم بالكور",
-      title: "تخريم بالكور في الجسور الخرسانية",
-      desc: "اختراق الخرسانة المسلحة والحديد بدقة دون إضعاف الجسر."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.27 PM.mp4",
-      category: "laser",
-      categoryLabel: "قص خرسانة ليزر",
-      title: "قص ليزر لتوسعة النوافذ والأبواب",
-      desc: "تنفيذ توسعة فتحات معمارية في الفلل والمجمعات بالكويت."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.30 PM.mp4",
-      category: "restoration",
-      categoryLabel: "مقاول ترميم",
-      title: "مقاول ترميم وتدعيم مباني الكويت",
-      desc: "تهيئة الموقع وتدعيم الفتحات الخرسانية بعد القص."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.26 PM (1).mp4",
-      category: "concrete",
-      categoryLabel: "قص جدران وأسقف",
-      title: "إزالة أجزاء خرسانية بأمان كامل",
-      desc: "فصل الكتل الخرسانية الكبيرة لسهولة رفعها دون أضرار."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.29 PM (2).mp4",
-      category: "laser",
-      categoryLabel: "قص خرسانة ليزر",
-      title: "أعمال قص خرسانة ليزر متكاملة",
-      desc: "خطوات القياس والتثبيت والقص الليزري في الموقع."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.29 PM (1).mp4",
-      category: "concrete",
-      categoryLabel: "قص جدران وأسقف",
-      title: "قص خرسانة السراديب والممرات",
-      desc: "تعديل مداخل وممرات السرداب وفق المواصفات الهندسية."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.26 PM.mp4",
-      category: "restoration",
-      categoryLabel: "مقاول ترميم",
-      title: "مشروع قص وتعديل وترميم متكامل",
-      desc: "توثيق كامل لأعمال مقاول خرسانة ومقاول ترميم في الكويت."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.28 PM (1).mp4",
-      category: "core",
-      categoryLabel: "تخريم بالكور",
-      title: "مشروع تخريم بالكور وقص خرسانة",
-      desc: "تنفيذ فتحات التمديدات والقص الماسي في مشروع متكامل."
     }
   ];
 

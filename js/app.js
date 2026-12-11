@@ -3,56 +3,56 @@
 
   const PHONE_INTERNATIONAL = "96555361270";
 
-  // 8 lightweight workspace videos (including the 3 hero preview clips)
+  // 8 workspace videos in the portfolio gallery (7 new + 1 existing)
   const PROJECT_VIDEOS = [
     {
-      file: "WhatsApp Video 2026-12-08 at 11.32.29 PM.mp4",
+      file: "WhatsApp Video 2026-12-09 at 4.02.38 PM.mp4",
       category: "laser",
       categoryLabel: "قص خرسانة ليزر",
-      title: "قص خرسانة ليزر بدقة هندسية",
-      desc: "تنفيذ قص جدار خرساني بالمنشار الماسي الموجه بالليزر بدون أي اهتزاز."
+      title: "قص خرسانة ليزر لتعديل فتحات الأبواب",
+      desc: "تنفيذ قص وتوسيع فتحة باب في جدار خرساني بالمنشار الماسي الموجه بالليزر بدون اهتزاز."
     },
     {
-      file: "WhatsApp Video 2026-12-08 at 11.43.30 PM (1).mp4",
-      category: "restoration",
-      categoryLabel: "مقاول ترميم",
-      title: "ترميم وتعديل إنشائي للخرسانة",
-      desc: "أعمال تعديل وترميم هيكل خرساني وتجهيز الفتحات وفق المخطط."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.32.32 PM.mp4",
-      category: "core",
-      categoryLabel: "تخريم بالكور",
-      title: "تخريم خرسانة بالكور بالتبريد المائي",
-      desc: "ثقب دائري نظيف في الخرسانة المسلحة لتمرير التمديدات بدون غبار."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.40.42 PM (2).mp4",
+      file: "WhatsApp Video 2026-12-09 at 4.02.52 PM.mp4",
       category: "laser",
       categoryLabel: "قص خرسانة ليزر",
-      title: "فتح باب بالخرسانة المسلحة بالليزر",
-      desc: "حواف مستقيمة تماماً وجاهزة لتركيب الإطار دون تكسير عشوائي."
+      title: "قص جدار خرساني بالليزر والتبريد المائي",
+      desc: "قص طولي مستقيم بالليزر في الجدران الخرسانية لفتح الأبواب دون تصدع أو غبار."
     },
     {
-      file: "WhatsApp Video 2026-12-08 at 11.43.28 PM.mp4",
+      file: "WhatsApp Video 2026-12-09 at 4.04.26 PM.mp4",
       category: "concrete",
       categoryLabel: "قص جدران وأسقف",
-      title: "قص وتجهيز فتحات الأسقف الخرسانية",
-      desc: "تنفيذ فتحات هندسية دقيقة في السقف مع الحفاظ على الأمان الإنشائي."
+      title: "قص وإزالة كتل خرسانية بالونش",
+      desc: "فصل ورفع الأجزاء الخرسانية المسلحة بعد القص بالليزر بأمان تام في الموقع."
     },
     {
-      file: "WhatsApp Video 2026-12-08 at 11.43.26 PM (2).mp4",
-      category: "core",
-      categoryLabel: "تخريم بالكور",
-      title: "تخريم فتحات دكتات التكييف والسباكة",
-      desc: "تخريم خرساني بأقطار متعددة في الفلل والمباني بالكويت."
-    },
-    {
-      file: "WhatsApp Video 2026-12-08 at 11.43.27 PM (1).mp4",
+      file: "WhatsApp Video 2026-12-09 at 4.05.05 PM.mp4",
       category: "laser",
       categoryLabel: "قص خرسانة ليزر",
       title: "قص خرسانة بدون تصدع للجدران",
       desc: "استخدام المنشار الماسي لحماية الجدران المجاورة من التشققات."
+    },
+    {
+      file: "WhatsApp Video 2026-12-09 at 4.06.00 PM.mp4",
+      category: "core",
+      categoryLabel: "تخريم بالكور",
+      title: "تخريم خرسانة بالكور بالتبريد المائي",
+      desc: "تنفيذ فتحات كور دائرية دقيقة في الأسقف والجدران الخرسانية لتمرير التمديدات بدون تكسير."
+    },
+    {
+      file: "WhatsApp Video 2026-12-09 at 4.06.27 PM.mp4",
+      category: "restoration",
+      categoryLabel: "مقاول ترميم",
+      title: "فتح وتعديل بوابة في جدار خرساني مسلح",
+      desc: "قص وفصل كتلة خرسانية كاملة بدقة عالية لتجهيز فتحة باب ضمن أعمال التعديل والترميم."
+    },
+    {
+      file: "WhatsApp Video 2026-12-09 at 4.07.24 PM.mp4",
+      category: "core",
+      categoryLabel: "تخريم بالكور",
+      title: "تخريم فتحات دكتات التكييف والسباكة",
+      desc: "تخريم خرساني بأقطار متعددة في الفلل والمباني بالكويت."
     },
     {
       file: "WhatsApp Video 2026-12-08 at 11.40.42 PM (1).mp4",

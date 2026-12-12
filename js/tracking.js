@@ -13,7 +13,7 @@ const GOOGLE_TRACKING_CONFIG = {
     whatsappClick: "WHATSAPP_CONVERSION_LABEL",
     plannerLead: "LEAD_CONVERSION_LABEL"
   },
-  businessPhone: "55361270"
+  businessPhone: "97369770"
 };
 
 (function initGoogleTracking() {

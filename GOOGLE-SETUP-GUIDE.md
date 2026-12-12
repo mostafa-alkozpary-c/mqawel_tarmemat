@@ -19,7 +19,7 @@
 ## 4. Google Ads & Conversion Tracking (أكواد إعلانات جوجل والتحويلات)
 في ملف [index.html](index.html) وملف [js/tracking.js](js/tracking.js):
 - استبدل `AW-XXXXXXXXXX` برقم حساب Google Ads.
-- استبدل `CALL_FORWARDING_LABEL` برمز تحويل مكالمات الموقع (Website Call Conversions) ليتم تتبع المكالمات على الرقم `55361270`.
+- استبدل `CALL_FORWARDING_LABEL` برمز تحويل مكالمات الموقع (Website Call Conversions) ليتم تتبع المكالمات على الرقم `97369770`.
 - في ملف [js/tracking.js](js/tracking.js)، استبدل الرموز التالية بـ Conversion Labels الخاصة بحملتك:
   - `PHONE_CONVERSION_LABEL` (عند الضغط على زر الاتصال)
   - `WHATSAPP_CONVERSION_LABEL` (عند الضغط على زر الواتساب)

@@ -11,8 +11,6 @@
   --accent: #f59e0b;
   --accent-hover: #d97706;
   --laser: #ef4444;
-  --whatsapp: #16a34a;
-  --whatsapp-hover: #15803d;
   --border-dark: rgba(148, 163, 184, 0.16);
   --border-light: #e2e8f0;
   --radius-sm: 10px;
@@ -174,16 +172,6 @@ input:focus-visible {
   background: linear-gradient(135deg, #fbbf24, #f59e0b);
 }
 
-.btn-whatsapp {
-  background-color: var(--whatsapp);
-  color: #ffffff;
-  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.24);
-}
-
-.btn-whatsapp:hover {
-  background-color: var(--whatsapp-hover);
-}
-
 .btn-outline {
   background: rgba(255, 255, 255, 0.04);
   color: var(--text-light);
@@ -311,16 +299,9 @@ input:focus-visible {
   white-space: nowrap;
 }
 
-.header-actions .btn-whatsapp {
-  display: none;
-}
-
 @media (min-width: 640px) {
   .header-actions {
     gap: 0.6rem;
-  }
-  .header-actions .btn-whatsapp {
-    display: inline-flex;
   }
 }
 
@@ -1971,7 +1952,7 @@ input:focus-visible {
   left: 0;
   z-index: 1100;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   background: #0b0f14;
   border-top: 1px solid rgba(245, 158, 11, 0.35);
   box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.4);
@@ -1997,11 +1978,6 @@ input:focus-visible {
 .sticky-call {
   background: linear-gradient(135deg, #f59e0b, #ea580c);
   color: #0b0f14;
-}
-
-.sticky-wa {
-  background: var(--whatsapp);
-  color: #ffffff;
 }
 
 @media (prefers-reduced-motion: reduce) {

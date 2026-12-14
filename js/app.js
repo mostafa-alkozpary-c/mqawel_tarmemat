@@ -1,8 +1,6 @@
 (function () {
   "use strict";
 
-  const PHONE_INTERNATIONAL = "96597369770";
-
   // 8 workspace videos in the portfolio gallery (7 new + 1 existing)
   const PROJECT_VIDEOS = [
     {
@@ -434,7 +432,6 @@
     const modalDesc = document.getElementById("modalVideoDesc");
     const modalPrevBtn = document.getElementById("modalPrevBtn");
     const modalNextBtn = document.getElementById("modalNextBtn");
-    const modalWaBtn = document.getElementById("modalWhatsappBtn");
 
     let activeModalIndex = 0;
 
@@ -450,11 +447,6 @@
       modalVideo.src = encodeURI(item.file);
       enforceVideoSilence(modalVideo);
       modalVideo.play().catch(function () {});
-
-      if (modalWaBtn) {
-        const msg = "السلام عليكم، شاهدت فيديو (" + item.title + ") وأرغب في طلب تنفيذ خدمة مشابهة في الكويت.";
-        modalWaBtn.href = "https://wa.me/" + PHONE_INTERNATIONAL + "?text=" + encodeURIComponent(msg);
-      }
 
       if (window.KuwaitConcreteTracker) {
         window.KuwaitConcreteTracker.trackInteraction("video_reel_open", { video_title: item.title });
@@ -515,7 +507,6 @@
     const descEl = document.getElementById("resultDescription");
     const equipEl = document.getElementById("resultEquipment");
     const areaEl = document.getElementById("resultArea");
-    const waBtn = document.getElementById("plannerWhatsappBtn");
 
     if (!serviceGroup || !propertyGroup || !govSelect) return;
 
@@ -540,18 +531,6 @@
       }
       if (areaEl) {
         areaEl.textContent = state.governorate + " - دولة الكويت";
-      }
-
-      if (waBtn) {
-        let message =
-          "السلام عليكم، أرغب في طلب معاينة واستشارة فنية من شركة مشاهد المها لقص وتخريم الخرسانة:\n" +
-          "• نوع العمل: " + state.service + "\n" +
-          "• نوع العقار: " + state.property + "\n" +
-          "• المحافظة: " + state.governorate;
-        if (state.notes.trim()) {
-          message += "\n• تفاصيل إضافية: " + state.notes.trim();
-        }
-        waBtn.href = "https://wa.me/" + PHONE_INTERNATIONAL + "?text=" + encodeURIComponent(message);
       }
     }
 
@@ -581,18 +560,6 @@
       notesEl.addEventListener("input", function () {
         state.notes = notesEl.value;
         updateRecommendation();
-      });
-    }
-
-    if (waBtn) {
-      waBtn.addEventListener("click", function () {
-        if (window.KuwaitConcreteTracker) {
-          window.KuwaitConcreteTracker.trackPlannerLead(
-            state.service,
-            state.property,
-            state.governorate
-          );
-        }
       });
     }
 

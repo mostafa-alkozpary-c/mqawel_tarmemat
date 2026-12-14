@@ -10,8 +10,8 @@ const GOOGLE_TRACKING_CONFIG = {
   gtmId: "",
   conversionLabels: {
     phoneCall: "QWJ8CNi9mswdEPS_4shE",
-    whatsappClick: "",
-    plannerLead: ""
+    whatsappClick: "P8wGCJGCpMwdEPS_4shE",
+    plannerLead: "P8wGCJGCpMwdEPS_4shE"
   },
   businessPhone: "97369770"
 };
@@ -44,12 +44,14 @@ const GOOGLE_TRACKING_CONFIG = {
 
     const payload = {
       send_to: GOOGLE_TRACKING_CONFIG.adsId + "/" + label,
-      value: 1.0,
-      currency: "EGP",
       transport_type: "beacon",
       event_category: "lead",
       event_label: locationLabel || "website"
     };
+    if (labelKey === "phoneCall") {
+      payload.value = 1.0;
+      payload.currency = "EGP";
+    }
     if (typeof eventCallback === "function") {
       payload.event_callback = eventCallback;
     }
@@ -63,7 +65,8 @@ const GOOGLE_TRACKING_CONFIG = {
         window.location = url;
       }
     };
-    fireAdsConversion("phoneCall", "direct", callback);
+    const isWhatsapp = typeof url === "string" && /wa\.me|whatsapp/i.test(url);
+    fireAdsConversion(isWhatsapp ? "whatsappClick" : "phoneCall", "direct", callback);
     return false;
   };
 

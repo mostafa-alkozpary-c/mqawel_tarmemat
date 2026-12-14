@@ -9,7 +9,7 @@ const GOOGLE_TRACKING_CONFIG = {
   ga4Id: "",
   gtmId: "",
   conversionLabels: {
-    phoneCall: "",
+    phoneCall: "QWJ8CNi9mswdEPS_4shE",
     whatsappClick: "",
     plannerLead: ""
   },
@@ -38,16 +38,34 @@ const GOOGLE_TRACKING_CONFIG = {
     }
   }
 
-  function fireAdsConversion(labelKey, locationLabel) {
+  function fireAdsConversion(labelKey, locationLabel, eventCallback) {
     const label = GOOGLE_TRACKING_CONFIG.conversionLabels[labelKey];
     if (!label || !GOOGLE_TRACKING_CONFIG.adsId) return;
 
-    fireGtagEvent("conversion", {
+    const payload = {
       send_to: GOOGLE_TRACKING_CONFIG.adsId + "/" + label,
+      value: 1.0,
+      currency: "EGP",
+      transport_type: "beacon",
       event_category: "lead",
       event_label: locationLabel || "website"
-    });
+    };
+    if (typeof eventCallback === "function") {
+      payload.event_callback = eventCallback;
+    }
+
+    fireGtagEvent("conversion", payload);
   }
+
+  window.gtag_report_conversion = function (url) {
+    const callback = function () {
+      if (typeof url !== "undefined") {
+        window.location = url;
+      }
+    };
+    fireAdsConversion("phoneCall", "direct", callback);
+    return false;
+  };
 
   window.KuwaitConcreteTracker = {
     trackPhoneClick: function (locationLabel) {

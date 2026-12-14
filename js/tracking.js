@@ -5,13 +5,13 @@
  * استبدل القيم التالية بأكواد حسابك الفعلية في Google Ads و GA4:
  */
 const GOOGLE_TRACKING_CONFIG = {
-  adsId: "AW-XXXXXXXXXX",
-  ga4Id: "G-XXXXXXXXXX",
-  gtmId: "GTM-XXXXXXX",
+  adsId: "AW-18406219764",
+  ga4Id: "",
+  gtmId: "",
   conversionLabels: {
-    phoneCall: "PHONE_CONVERSION_LABEL",
-    whatsappClick: "WHATSAPP_CONVERSION_LABEL",
-    plannerLead: "LEAD_CONVERSION_LABEL"
+    phoneCall: "",
+    whatsappClick: "",
+    plannerLead: ""
   },
   businessPhone: "97369770"
 };

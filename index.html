@@ -24,10 +24,10 @@
   <meta name="geo.placename" content="Kuwait" />
   <meta name="theme-color" content="#0B0F14" />
 
-  <!-- Canonical & Hreflang (استبدل YOUR-DOMAIN.com بالدومين الفعلي عند الرفع) -->
-  <link rel="canonical" href="https://YOUR-DOMAIN.com/" />
-  <link rel="alternate" hreflang="ar-kw" href="https://YOUR-DOMAIN.com/" />
-  <link rel="alternate" hreflang="ar" href="https://YOUR-DOMAIN.com/" />
+  <!-- Canonical & Hreflang -->
+  <link rel="canonical" href="https://mqaweltarmemat.vercel.app/" />
+  <link rel="alternate" hreflang="ar-kw" href="https://mqaweltarmemat.vercel.app/" />
+  <link rel="alternate" hreflang="ar" href="https://mqaweltarmemat.vercel.app/" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
@@ -35,7 +35,7 @@
   <meta property="og:site_name" content="مشاهد المها لقص وتخريم الخرسانة" />
   <meta property="og:title" content="مشاهد المها | مقاول قص خرسانة وقص خرسانة ليزر في الكويت | 97369770" />
   <meta property="og:description" content="خدمات قص خرسانة ليزر بدون اهتزاز، تخريم بالكور، فتح أبواب ونوافذ، وتعديلات خرسانية في جميع محافظات الكويت. اتصل الآن: 97369770" />
-  <meta property="og:url" content="https://YOUR-DOMAIN.com/" />
+  <meta property="og:url" content="https://mqaweltarmemat.vercel.app/" />
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -52,44 +52,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
 
   <!-- =========================================================
-       3. GOOGLE TAG MANAGER (HEAD SNIPPET)
-       استبدل GTM-XXXXXXX برقم حاوية Google Tag Manager الخاصة بك
+       3. GOOGLE TAG (gtag.js) - GOOGLE ADS
        ========================================================= -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-XXXXXXX');
-  </script>
-  <!-- End Google Tag Manager -->
-
-  <!-- =========================================================
-       4. GOOGLE TAG (gtag.js) - GOOGLE ADS + GOOGLE ANALYTICS 4
-       استبدل AW-XXXXXXXXXX برقم حساب Google Ads
-       واستبدل G-XXXXXXXXXX برقم قياس Google Analytics 4
-       ========================================================= -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18406219764"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    // Google Analytics 4 (GA4)
-    gtag('config', 'G-XXXXXXXXXX', {
-      'anonymize_ip': true,
-      'language': 'ar-kw'
-    });
-
     // Google Ads Base Tag
-    gtag('config', 'AW-XXXXXXXXXX');
-
-    // Google Ads Website Call Conversion (تتبع تحويلات المكالمات الهاتفية على الرقم 97369770)
-    // استبدل CALL_FORWARDING_LABEL برمز التحويل من إعدادات Call Extensions / Website Calls في Google Ads
-    gtag('config', 'AW-XXXXXXXXXX/CALL_FORWARDING_LABEL', {
-      'phone_conversion_number': '97369770'
-    });
+    gtag('config', 'AW-18406219764');
   </script>
 
   <!-- =========================================================
@@ -101,11 +73,11 @@
     "@graph": [
       {
         "@type": ["HomeAndConstructionBusiness", "GeneralContractor"],
-        "@id": "https://YOUR-DOMAIN.com/#business",
+        "@id": "https://mqaweltarmemat.vercel.app/#business",
         "name": "مشاهد المها لقص وتخريم الخرسانة - الكويت",
         "alternateName": ["مشاهد المها", "مقاول قص خرسانة الكويت", "قص خرسانة ليزر الكويت"],
         "description": "شركة مشاهد المها لقص الخرسانة بالليزر وتخريم بالكور وفتح الأبواب والنوافذ والمصاعد في جميع محافظات الكويت باستخدام أحدث المعدات الماسية بدون اهتزاز.",
-        "url": "https://YOUR-DOMAIN.com/",
+        "url": "https://mqaweltarmemat.vercel.app/",
         "telephone": "+96597369770",
         "contactPoint": {
           "@type": "ContactPoint",
@@ -169,8 +141,8 @@
       },
       {
         "@type": "WebSite",
-        "@id": "https://YOUR-DOMAIN.com/#website",
-        "url": "https://YOUR-DOMAIN.com/",
+        "@id": "https://mqaweltarmemat.vercel.app/#website",
+        "url": "https://mqaweltarmemat.vercel.app/",
         "name": "مشاهد المها | قص خرسانة ليزر وتخريم بالكور في الكويت",
         "inLanguage": "ar-KW"
       },
@@ -181,7 +153,7 @@
             "@type": "ListItem",
             "position": 1,
             "name": "الرئيسية - مقاول قص خرسانة الكويت",
-            "item": "https://YOUR-DOMAIN.com/"
+            "item": "https://mqaweltarmemat.vercel.app/"
           }
         ]
       },
@@ -189,7 +161,7 @@
         "@type": "VideoObject",
         "name": "أعمال قص خرسانة ليزر وتخريم بالكور في الكويت",
         "description": "لقطات ميدانية لتنفيذ أعمال قص الخرسانة بالليزر والمنشار الماسي وتعديل الفتحات الخرسانية بدون اهتزاز في الكويت.",
-        "contentUrl": "https://YOUR-DOMAIN.com/WhatsApp%20Video%202026-12-08%20at%2011.32.29%20PM.mp4",
+        "contentUrl": "https://mqaweltarmemat.vercel.app/WhatsApp%20Video%202026-12-08%20at%2011.32.29%20PM.mp4",
         "uploadDate": "2026-12-08",
         "inLanguage": "ar"
       },
@@ -245,15 +217,6 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- =========================================================
-       GOOGLE TAG MANAGER (NOSCRIPT BODY SNIPPET)
-       ========================================================= -->
-  <noscript>
-    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
-            height="0" width="0" style="display:none;visibility:hidden"></iframe>
-  </noscript>
-  <!-- End Google Tag Manager (noscript) -->
-
   <!-- Top Ambient Laser Line -->
   <div class="laser-progress-bar" id="scrollProgress" aria-hidden="true"></div>
 

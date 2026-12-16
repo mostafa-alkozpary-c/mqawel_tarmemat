@@ -13,7 +13,7 @@ const GOOGLE_TRACKING_CONFIG = {
     whatsappClick: "P8wGCJGCpMwdEPS_4shE",
     plannerLead: "P8wGCJGCpMwdEPS_4shE"
   },
-  businessPhone: "97369770"
+  businessPhone: "55361270"
 };
 
 (function initGoogleTracking() {

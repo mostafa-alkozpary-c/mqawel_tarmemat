@@ -212,7 +212,11 @@
         tab.setAttribute("aria-selected", "true");
 
         const src = tab.getAttribute("data-src");
+        const poster = tab.getAttribute("data-poster");
         const caption = tab.getAttribute("data-caption");
+        if (poster) {
+          heroVideo.poster = poster;
+        }
         if (src && heroVideo.getAttribute("src") !== src) {
           heroVideo.src = src;
           enforceVideoSilence(heroVideo);
@@ -326,13 +330,14 @@
       visibleList.forEach(function (item) {
         const globalIndex = PROJECT_VIDEOS.indexOf(item);
         const encodedSrc = encodeURI(item.file) + "#t=0.5";
+        const posterSrc = encodeURI("assets/thumbs/" + item.file.replace(/\.mp4$/i, ".jpg"));
 
         const card = document.createElement("article");
         card.className = "video-card";
 
         card.innerHTML =
           '<div class="video-thumb-wrap" data-index="' + globalIndex + '">' +
-          '  <video class="js-muted-video" data-src="' + encodedSrc + '" muted loop playsinline disableRemotePlayback preload="none" aria-label="' + item.title + '"></video>' +
+          '  <video class="js-muted-video" data-src="' + encodedSrc + '" poster="' + posterSrc + '" muted loop playsinline disableRemotePlayback preload="none" aria-label="' + item.title + '"></video>' +
           '  <div class="video-overlay-top">' +
           '    <span class="video-cat-pill">' + item.categoryLabel + "</span>" +
           '    <span class="video-silent-pill">بدون صوت 🔇</span>' +
@@ -344,7 +349,7 @@
           "  <p>" + item.desc + "</p>" +
           '  <div class="video-card-footer">' +
           '    <button type="button" class="video-expand-btn" data-index="' + globalIndex + '">تكبير الفيديو ⤢</button>' +
-          '    <a href="tel:+96597369770" class="inline-link js-track-phone" data-location="video-card" dir="ltr">97369770</a>' +
+          '    <a href="tel:+96555361270" class="inline-link js-track-phone" data-location="video-card" dir="ltr">55361270</a>' +
           "  </div>" +
           "</div>";
 
@@ -589,7 +594,16 @@
     const panel = document.getElementById("govPanel");
     if (!tabs.length || !panel) return;
 
+    const preRenderedPanels = panel.querySelectorAll(".gov-card-panel");
+
     function renderGovernorate(key) {
+      if (preRenderedPanels.length) {
+        preRenderedPanels.forEach(function (govCard) {
+          govCard.hidden = govCard.getAttribute("data-gov") !== key;
+        });
+        return;
+      }
+
       const data = KUWAIT_GOVERNORATES[key] || KUWAIT_GOVERNORATES.capital;
       const areasHtml = data.areas
         .map(function (area) {
@@ -600,11 +614,11 @@
       panel.innerHTML =
         '<div class="gov-panel-header">' +
         "  <h3>" + data.title + "</h3>" +
-        '  <a href="tel:+96597369770" class="btn btn-primary btn-sm js-track-phone" data-location="gov-' + key + '">' +
-        '    اتصل الآن: <span dir="ltr">97369770</span>' +
+        '  <a href="tel:+96555361270" class="btn btn-primary btn-sm js-track-phone" data-location="gov-' + key + '">' +
+        '    اتصل الآن: <span dir="ltr">55361270</span>' +
         "  </a>" +
         "</div>" +
-        '<p style="margin:0;color:#475569;">' + data.summary + "</p>" +
+        '<p class="gov-panel-summary">' + data.summary + "</p>" +
         '<div class="gov-areas-list">' + areasHtml + "</div>";
     }
 
